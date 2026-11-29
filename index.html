@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>あなたにぴったりのカフェ診断</title>
+<style>
+body {
+  font-family: sans-serif;
+  background: #fff4f0;
+  color: #59443d;
+  text-align: center;
+  padding: 30px 15px;
+}
+.card {
+  max-width: 420px;
+  margin: auto;
+  background: white;
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px #e8d5ce;
+}
+h1 { color: #bd8170; }
+button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0;
+  border: none;
+  border-radius: 12px;
+  background: #d9a697;
+  color: white;
+  font-size: 16px;
+}
+#result { margin-top: 20px; font-weight: bold; }
+</style>
+</head>
+<body>
+<div class="card">
+<h1>☕ カフェ診断 ♡</h1>
+<p>あなたにぴったりのカフェを見つけよう！</p>
+<h3>今日はどんな気分？</h3>
+<button onclick="showResult(0)">ゆっくり落ち着きたい</button>
+<button onclick="showResult(1)">甘いものを楽しみたい</button>
+<button onclick="showResult(2)">おしゃれな空間に行きたい</button>
+<button onclick="showResult(3)">友達と楽しく過ごしたい</button>
+<div id="result"></div>
+</div>
+<script>
+function showResult(n) {
+const results = [
+"おすすめは、静かな隠れ家カフェ♡",
+"おすすめは、ケーキが楽しめるスイーツカフェ♡",
+"おすすめは、インテリアがおしゃれなカフェ♡",
+"おすすめは、広々とした居心地のよいカフェ♡"
+];
+document.getElementById("result").innerText = results[n];
+}
+</script>
+</body>
+</html>
